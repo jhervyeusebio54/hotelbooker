@@ -1,0 +1,8 @@
+BK001|John Smith|Grand Plaza Hotel|2026-02-05|confirmed|599
+BK002|Sarah Johnson|Beachside Paradise|2026-02-08|confirmed|1197
+BK003|Michael Brown|Urban Luxury Suites|2026-02-03|checked-in|498
+BK004|Emily Davis|Mountain Peak Lodge|2026-02-10|pending|1047
+BK005|David Wilson|Boutique Heritage Inn|2026-02-07|confirmed|378
+BK006|Lisa Anderson|City Center Comfort|2026-01-30|completed|318
+BK007|John Smith|Mountain Peak Lodge|2026-01-15|completed|1396
+BK008|Sarah Johnson|Grand Plaza Hotel|2026-01-20|confirmed|897

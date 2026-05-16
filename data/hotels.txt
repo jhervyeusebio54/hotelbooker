@@ -1,0 +1,6 @@
+1|SOGO|Cavite, General trias|4.7|324|299|sogo1.jpg|Free WiFi,Pool,Spa,Restaurant
+2|One Seraneta Hotels|Cavite, Bacoor|4.0|198|249|seraneta1.jpg|Free WiFi,Gym,Bar,Business Center
+3|Hotel101|MOA Complex, 1300 Metro Manila|4.4|452|399|hotel101.jpg|Beach Access,Pool,Spa,Restaurant,Water Sports
+4|Hop Inn Hotel|Malate, 1004 Metro Manila|4.1|276|189|hopin.jpg|Free WiFi,Breakfast,Historic Building
+5|The Heritage Hotel|Roxas Boulevard corner Edsa Pasay City|4.6|389|349|heritage.jpg|Ski-in/Ski-out,Hot Tub,Restaurant,Mountain Views
+6|Golden Phoenix Hotel|CBP D. Macapagal, Pasay City, 1300 Metro Manila|4.0|143|159|goldenphoenix.jpg|Free WiFi,Parking,Pet Friendly

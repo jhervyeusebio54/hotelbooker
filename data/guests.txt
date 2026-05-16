@@ -1,0 +1,6 @@
+1|John Smith|john.smith@example.com|+1 (555) 123-4567|2024-06-15|8|4567.0|2026-02-05|vip|HB7A4F2C9,Grand Plaza Hotel,2026-02-05,2026-02-08,599;;HB4C1D8E2,Beachside Paradise Resort,2025-12-20,2025-12-25,1995
+2|Sarah Johnson|sarah.j@example.com|+1 (555) 234-5678|2024-08-22|5|2847.0|2026-02-08|active|HB9E2B1F8,Beachside Paradise Resort,2026-02-08,2026-02-11,1197
+3|Michael Brown|mbrown@example.com|+1 (555) 345-6789|2025-01-10|12|6234.0|2026-02-03|vip|HB3C7D5A2,Urban Luxury Suites,2026-02-03,2026-02-05,498
+4|Emily Davis|emily.davis@example.com|+1 (555) 456-7890|2025-03-05|3|1876.0|2026-02-10|active|HB1F8E4B6,Mountain Peak Lodge,2026-02-10,2026-02-13,1047
+5|David Wilson|dwilson@example.com|+1 (555) 567-8901|2024-11-18|6|3124.0|2026-02-07|active|HB6A2C9E1,Boutique Heritage Inn,2026-02-07,2026-02-09,378
+6|Lisa Anderson|landerson@example.com|+1 (555) 678-9012|2023-05-12|2|876.0|2025-11-20|inactive|HB8D4F1B3,City Center Comfort Hotel,2026-01-30,2026-02-01,318
